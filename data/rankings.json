@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-10-16T12:15:02.655586+00:00",
+  "generatedAt": "2026-10-19T12:15:21.897442+00:00",
   "rankings": {
     "composite": [
       {
         "symbol": "SPY",
-        "score": 71.6,
+        "score": 71.0,
         "action": "Continue observing"
       },
       {
         "symbol": "VOO",
-        "score": 71.3,
+        "score": 70.7,
         "action": "Continue observing"
       },
       {
         "symbol": "VTI",
-        "score": 71.1,
+        "score": 70.5,
         "action": "Continue observing"
       },
       {
         "symbol": "QQQ",
-        "score": 69.9,
+        "score": 68.8,
         "action": "Continue observing"
       },
       {
         "symbol": "MSFT",
-        "score": 68.6,
+        "score": 67.9,
         "action": "Continue observing"
       },
       {
@@ -34,47 +34,47 @@
       },
       {
         "symbol": "NVDA",
-        "score": 66.6,
+        "score": 65.6,
         "action": "Continue observing"
       },
       {
         "symbol": "GOOGL",
-        "score": 66.0,
+        "score": 65.2,
         "action": "Continue observing"
       },
       {
         "symbol": "AAPL",
-        "score": 63.6,
+        "score": 63.4,
         "action": "Continue observing"
       },
       {
         "symbol": "TSM",
-        "score": 60.9,
+        "score": 59.5,
         "action": "Not attractive for now"
       },
       {
         "symbol": "AMZN",
-        "score": 58.8,
+        "score": 58.1,
         "action": "Not attractive for now"
       },
       {
         "symbol": "AMD",
-        "score": 56.3,
+        "score": 53.4,
         "action": "Not attractive for now"
       },
       {
         "symbol": "PLTR",
-        "score": 55.0,
+        "score": 53.2,
         "action": "Not attractive for now"
       },
       {
         "symbol": "ASML",
-        "score": 53.8,
+        "score": 53.0,
         "action": "Not attractive for now"
       },
       {
         "symbol": "AVGO",
-        "score": 53.5,
+        "score": 51.6,
         "action": "Not attractive for now"
       },
       {
@@ -84,23 +84,23 @@
       },
       {
         "symbol": "TSLA",
-        "score": 48.7,
+        "score": 47.6,
         "action": "Not attractive for now"
       },
       {
         "symbol": "NOW",
-        "score": 48.3,
-        "action": "Not attractive for now"
-      },
-      {
-        "symbol": "ORCL",
-        "score": 43.6,
+        "score": 47.3,
         "action": "Not attractive for now"
       },
       {
         "symbol": "PDD",
-        "score": 42.8,
+        "score": 42.7,
         "action": "Continue observing"
+      },
+      {
+        "symbol": "ORCL",
+        "score": 41.8,
+        "action": "Not attractive for now"
       }
     ],
     "buffett_munger": [
@@ -161,7 +161,7 @@
       },
       {
         "symbol": "AVGO",
-        "score": 52.6,
+        "score": 52.4,
         "action": "Not attractive for now"
       },
       {
@@ -186,7 +186,7 @@
       },
       {
         "symbol": "AMD",
-        "score": 49.1,
+        "score": 49.0,
         "action": "Not attractive for now"
       },
       {
@@ -201,7 +201,7 @@
       },
       {
         "symbol": "ORCL",
-        "score": 46.9,
+        "score": 47.2,
         "action": "Not attractive for now"
       }
     ],
@@ -263,7 +263,7 @@
       },
       {
         "symbol": "AVGO",
-        "score": 28.7,
+        "score": 28.2,
         "action": "Not attractive for now"
       },
       {
@@ -288,12 +288,12 @@
       },
       {
         "symbol": "AMD",
-        "score": 22.0,
+        "score": 21.9,
         "action": "Not attractive for now"
       },
       {
         "symbol": "PLTR",
-        "score": 21.0,
+        "score": 20.8,
         "action": "Not attractive for now"
       },
       {
@@ -303,79 +303,69 @@
       },
       {
         "symbol": "ORCL",
-        "score": 17.8,
+        "score": 18.3,
         "action": "Not attractive for now"
       }
     ],
     "peter_lynch": [
       {
         "symbol": "MSFT",
-        "score": 75.3,
+        "score": 74.1,
         "action": "Continue observing"
       },
       {
         "symbol": "QQQ",
-        "score": 70.9,
+        "score": 69.1,
         "action": "Continue observing"
       },
       {
         "symbol": "NVDA",
-        "score": 70.5,
+        "score": 68.9,
         "action": "Continue observing"
       },
       {
-        "symbol": "AMD",
-        "score": 69.4,
-        "action": "Not attractive for now"
-      },
-      {
         "symbol": "VOO",
-        "score": 69.0,
+        "score": 68.0,
         "action": "Continue observing"
       },
       {
         "symbol": "SPY",
-        "score": 68.6,
+        "score": 67.6,
         "action": "Continue observing"
       },
       {
         "symbol": "VTI",
-        "score": 68.5,
+        "score": 67.6,
+        "action": "Continue observing"
+      },
+      {
+        "symbol": "GOOGL",
+        "score": 66.4,
         "action": "Continue observing"
       },
       {
         "symbol": "PLTR",
-        "score": 68.2,
+        "score": 65.4,
         "action": "Not attractive for now"
       },
       {
-        "symbol": "GOOGL",
-        "score": 67.7,
-        "action": "Continue observing"
-      },
-      {
-        "symbol": "TSM",
-        "score": 64.0,
+        "symbol": "AMD",
+        "score": 64.6,
         "action": "Not attractive for now"
       },
       {
         "symbol": "AAPL",
-        "score": 62.5,
+        "score": 62.1,
         "action": "Continue observing"
       },
       {
+        "symbol": "TSM",
+        "score": 61.6,
+        "action": "Not attractive for now"
+      },
+      {
         "symbol": "AMZN",
-        "score": 59.7,
-        "action": "Not attractive for now"
-      },
-      {
-        "symbol": "ASML",
-        "score": 59.1,
-        "action": "Not attractive for now"
-      },
-      {
-        "symbol": "NOW",
-        "score": 59.1,
+        "score": 58.5,
         "action": "Not attractive for now"
       },
       {
@@ -384,28 +374,38 @@
         "action": "Cash management candidate"
       },
       {
-        "symbol": "AVGO",
-        "score": 57.9,
+        "symbol": "ASML",
+        "score": 57.7,
+        "action": "Not attractive for now"
+      },
+      {
+        "symbol": "NOW",
+        "score": 57.6,
         "action": "Not attractive for now"
       },
       {
         "symbol": "CRM",
-        "score": 56.7,
+        "score": 56.8,
+        "action": "Not attractive for now"
+      },
+      {
+        "symbol": "AVGO",
+        "score": 55.3,
         "action": "Not attractive for now"
       },
       {
         "symbol": "TSLA",
-        "score": 52.0,
-        "action": "Not attractive for now"
-      },
-      {
-        "symbol": "ORCL",
         "score": 50.2,
         "action": "Not attractive for now"
       },
       {
+        "symbol": "ORCL",
+        "score": 46.8,
+        "action": "Not attractive for now"
+      },
+      {
         "symbol": "PDD",
-        "score": 40.6,
+        "score": 40.3,
         "action": "Continue observing"
       }
     ],
@@ -427,12 +427,12 @@
       },
       {
         "symbol": "VTI",
-        "score": 83.2,
+        "score": 83.1,
         "action": "Continue observing"
       },
       {
         "symbol": "QQQ",
-        "score": 77.0,
+        "score": 76.9,
         "action": "Continue observing"
       },
       {
@@ -442,7 +442,7 @@
       },
       {
         "symbol": "GOOGL",
-        "score": 61.6,
+        "score": 61.5,
         "action": "Continue observing"
       },
       {
@@ -462,7 +462,7 @@
       },
       {
         "symbol": "MSFT",
-        "score": 55.0,
+        "score": 55.9,
         "action": "Continue observing"
       },
       {
@@ -472,7 +472,7 @@
       },
       {
         "symbol": "AVGO",
-        "score": 51.2,
+        "score": 50.6,
         "action": "Not attractive for now"
       },
       {
@@ -492,94 +492,94 @@
       },
       {
         "symbol": "AMD",
-        "score": 37.1,
-        "action": "Not attractive for now"
-      },
-      {
-        "symbol": "ORCL",
-        "score": 36.8,
-        "action": "Not attractive for now"
-      },
-      {
-        "symbol": "NOW",
-        "score": 36.2,
+        "score": 40.8,
         "action": "Not attractive for now"
       },
       {
         "symbol": "PLTR",
-        "score": 35.6,
+        "score": 37.7,
+        "action": "Not attractive for now"
+      },
+      {
+        "symbol": "ORCL",
+        "score": 37.5,
+        "action": "Not attractive for now"
+      },
+      {
+        "symbol": "NOW",
+        "score": 37.4,
         "action": "Not attractive for now"
       }
     ],
     "tech_growth_risk": [
       {
         "symbol": "MSFT",
-        "score": 75.4,
+        "score": 74.5,
         "action": "Continue observing"
       },
       {
         "symbol": "NVDA",
-        "score": 73.3,
+        "score": 72.1,
         "action": "Continue observing"
       },
       {
         "symbol": "QQQ",
-        "score": 71.0,
+        "score": 69.5,
         "action": "Continue observing"
       },
       {
         "symbol": "GOOGL",
-        "score": 69.9,
+        "score": 68.9,
         "action": "Continue observing"
       },
       {
         "symbol": "VOO",
-        "score": 66.2,
-        "action": "Continue observing"
-      },
-      {
-        "symbol": "SPY",
-        "score": 65.8,
-        "action": "Continue observing"
-      },
-      {
-        "symbol": "VTI",
         "score": 65.4,
         "action": "Continue observing"
       },
       {
-        "symbol": "AAPL",
+        "symbol": "SPY",
         "score": 65.0,
         "action": "Continue observing"
       },
       {
-        "symbol": "AMD",
-        "score": 64.9,
-        "action": "Not attractive for now"
+        "symbol": "VTI",
+        "score": 64.7,
+        "action": "Continue observing"
+      },
+      {
+        "symbol": "AAPL",
+        "score": 64.7,
+        "action": "Continue observing"
       },
       {
         "symbol": "TSM",
-        "score": 64.9,
+        "score": 62.9,
         "action": "Not attractive for now"
       },
       {
-        "symbol": "PLTR",
-        "score": 62.5,
+        "symbol": "AMD",
+        "score": 61.0,
         "action": "Not attractive for now"
       },
       {
         "symbol": "AMZN",
-        "score": 61.8,
+        "score": 60.8,
+        "action": "Not attractive for now"
+      },
+      {
+        "symbol": "PLTR",
+        "score": 60.1,
         "action": "Not attractive for now"
       },
       {
         "symbol": "ASML",
-        "score": 60.7,
+        "score": 59.6,
         "action": "Not attractive for now"
       },
       {
         "symbol": "AVGO",
-        "score": 59.4,
+        "score": 57.1,
         "action": "Not attractive for now"
       },
       {
@@ -589,27 +589,27 @@
       },
       {
         "symbol": "CRM",
-        "score": 53.1,
+        "score": 53.2,
         "action": "Not attractive for now"
       },
       {
         "symbol": "NOW",
-        "score": 52.9,
+        "score": 51.6,
         "action": "Not attractive for now"
       },
       {
         "symbol": "TSLA",
-        "score": 51.7,
+        "score": 50.2,
         "action": "Not attractive for now"
       },
       {
         "symbol": "ORCL",
-        "score": 45.4,
+        "score": 42.9,
         "action": "Not attractive for now"
       },
       {
         "symbol": "PDD",
-        "score": 38.9,
+        "score": 38.7,
         "action": "Continue observing"
       }
     ]
