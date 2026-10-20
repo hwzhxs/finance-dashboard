@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-19T12:15:21.897442+00:00",
+  "generatedAt": "2026-10-20T12:15:10.550975+00:00",
   "source": {
     "prices": "Yahoo Finance unofficial public endpoints",
     "managerFootprints": "Curated reference notes; verify 13F before treating as current holdings"
@@ -23,33 +23,29 @@
       "quote": {
         "shortName": "State Street SPDR S&P 500 ETF T",
         "longName": "State Street SPDR S&P 500 ETF Trust",
-        "regularMarketPrice": 763.25,
-        "regularMarketChange": -8.53997802734375,
-        "regularMarketChangePercent": -1.1065157971047346,
-        "regularMarketPreviousClose": 771.7899780273438,
+        "regularMarketPrice": 766.48,
+        "regularMarketChange": 3.22998046875,
+        "regularMarketChangePercent": 0.42318774566001416,
+        "regularMarketPreviousClose": 763.25,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 781.62,
         "fiftyTwoWeekLow": 629.28,
-        "regularMarketVolume": 63538029,
+        "regularMarketVolume": 38390884,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 0.0852379274681958,
-        "return3mPct": 2.000584021625107,
-        "return1yPct": 14.879812033881091,
-        "volatilityPct": 12.745838400935714,
+        "return1mPct": 0.6288618745146524,
+        "return3mPct": 2.551478841523447,
+        "return1yPct": 14.178458871823342,
+        "volatilityPct": 12.71277609038148,
         "maxDrawdownPct": -9.133132097249053,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 664.3900146484375
-          },
           {
             "date": "2025-10-20",
             "close": 671.2999877929688
@@ -1049,6 +1045,10 @@
           {
             "date": "2026-10-16",
             "close": 763.25
+          },
+          {
+            "date": "2026-10-19",
+            "close": 766.47998046875
           }
         ]
       },
@@ -1067,7 +1067,7 @@
           "quality": 78,
           "moat": 82,
           "risk": 81.6,
-          "momentum": 55.2,
+          "momentum": 56.1,
           "aiExposure": 45,
           "diversification": 90,
           "expense": 88,
@@ -1075,12 +1075,12 @@
           "managerReference": 58
         },
         "perspectives": {
-          "composite": 71.0,
+          "composite": 71.1,
           "buffett_munger": 79.5,
           "bogle": 87.8,
-          "peter_lynch": 67.6,
+          "peter_lynch": 67.8,
           "howard_marks": 83.3,
-          "tech_growth_risk": 65.0
+          "tech_growth_risk": 65.2
         },
         "action": {
           "label": "Continue observing",
@@ -1100,33 +1100,29 @@
       "quote": {
         "shortName": "Invesco QQQ Trust, Series 1",
         "longName": "Invesco QQQ Trust",
-        "regularMarketPrice": 709.8,
-        "regularMarketChange": -18.20001220703125,
-        "regularMarketChangePercent": -2.500001676790009,
-        "regularMarketPreviousClose": 728.0,
+        "regularMarketPrice": 718.36,
+        "regularMarketChange": 8.55999755859375,
+        "regularMarketChangePercent": 1.205973190449039,
+        "regularMarketPreviousClose": 709.7999877929688,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 762.86,
         "fiftyTwoWeekLow": 555.6,
-        "regularMarketVolume": 66926659,
+        "regularMarketVolume": 36830609,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -0.9931366521945262,
-        "return3mPct": 0.11707365955437865,
-        "return1yPct": 17.530176742525793,
-        "volatilityPct": 19.844490773731323,
+        "return1mPct": -0.42830782496154907,
+        "return3mPct": 1.8444758227740055,
+        "return1yPct": 17.467379265831507,
+        "volatilityPct": 19.84128778869922,
         "maxDrawdownPct": -12.1883680975564,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 603.9299926757812
-          },
           {
             "date": "2025-10-20",
             "close": 611.5399780273438
@@ -2126,6 +2122,10 @@
           {
             "date": "2026-10-16",
             "close": 709.7999877929688
+          },
+          {
+            "date": "2026-10-19",
+            "close": 718.3599853515625
           }
         ]
       },
@@ -2137,7 +2137,7 @@
           "quality": 74,
           "moat": 72,
           "risk": 72.5,
-          "momentum": 53.3,
+          "momentum": 55.1,
           "aiExposure": 72,
           "diversification": 64,
           "expense": 74,
@@ -2145,12 +2145,12 @@
           "managerReference": 50
         },
         "perspectives": {
-          "composite": 68.8,
+          "composite": 69.0,
           "buffett_munger": 72.7,
           "bogle": 69.7,
-          "peter_lynch": 69.1,
+          "peter_lynch": 69.4,
           "howard_marks": 76.9,
-          "tech_growth_risk": 69.5
+          "tech_growth_risk": 69.8
         },
         "action": {
           "label": "Continue observing",
@@ -2170,33 +2170,29 @@
       "quote": {
         "shortName": "Vanguard S&P 500 ETF",
         "longName": "Vanguard S&P 500 ETF",
-        "regularMarketPrice": 701.61,
-        "regularMarketChange": -7.82000732421875,
-        "regularMarketChangePercent": -1.1022944342575336,
-        "regularMarketPreviousClose": 709.4299926757812,
+        "regularMarketPrice": 704.6,
+        "regularMarketChange": 2.989990234375,
+        "regularMarketChangePercent": 0.4261612999816089,
+        "regularMarketPreviousClose": 701.6099853515625,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 718.47,
         "fiftyTwoWeekLow": 578.46,
-        "regularMarketVolume": 6030203,
+        "regularMarketVolume": 5578337,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 0.0827291314851708,
-        "return3mPct": 1.99746904675413,
-        "return1yPct": 14.874905713096798,
-        "volatilityPct": 12.76096777856397,
+        "return1mPct": 0.4018276627062001,
+        "return3mPct": 2.5573767579044615,
+        "return1yPct": 14.166274299913372,
+        "volatilityPct": 12.727287828069803,
         "maxDrawdownPct": -9.187121839889823,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 610.760009765625
-          },
           {
             "date": "2025-10-20",
             "close": 617.1699829101562
@@ -3196,6 +3192,10 @@
           {
             "date": "2026-10-16",
             "close": 701.6099853515625
+          },
+          {
+            "date": "2026-10-19",
+            "close": 704.5999755859375
           }
         ]
       },
@@ -3206,8 +3206,8 @@
           "value": 70,
           "quality": 80,
           "moat": 84,
-          "risk": 81.5,
-          "momentum": 55.2,
+          "risk": 81.6,
+          "momentum": 55.8,
           "aiExposure": 45,
           "diversification": 90,
           "expense": 96,
@@ -3215,12 +3215,12 @@
           "managerReference": 50
         },
         "perspectives": {
-          "composite": 70.7,
+          "composite": 70.8,
           "buffett_munger": 80.6,
           "bogle": 90.0,
-          "peter_lynch": 68.0,
+          "peter_lynch": 68.2,
           "howard_marks": 83.3,
-          "tech_growth_risk": 65.4
+          "tech_growth_risk": 65.5
         },
         "action": {
           "label": "Continue observing",
@@ -3229,7 +3229,7 @@
         },
         "explanation": [
           "ETF lens: diversification 90/100, cost 96/100.",
-          "Risk score is 81.5/100 based on recent volatility and drawdown."
+          "Risk score is 81.6/100 based on recent volatility and drawdown."
         ]
       }
     },
@@ -3240,33 +3240,29 @@
       "quote": {
         "shortName": "Vanguard Morningstar Total Stoc",
         "longName": "Vanguard Morningstar Total Stock Market ETF",
-        "regularMarketPrice": 374.07,
-        "regularMarketChange": -4.350006103515625,
-        "regularMarketChangePercent": -1.14951798244316,
-        "regularMarketPreviousClose": 378.4200134277344,
+        "regularMarketPrice": 375.54,
+        "regularMarketChange": 1.470001220703125,
+        "regularMarketChangePercent": 0.39297489558660637,
+        "regularMarketPreviousClose": 374.07000732421875,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 385.12,
         "fiftyTwoWeekLow": 310.4,
-        "regularMarketVolume": 3189632,
+        "regularMarketVolume": 2826667,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -0.3383569633033767,
-        "return3mPct": 1.2505061482035007,
-        "return1yPct": 14.289649030122797,
-        "volatilityPct": 13.020203448641663,
+        "return1mPct": 0.029303963798010813,
+        "return3mPct": 1.8082287841317601,
+        "return1yPct": 13.473332737028754,
+        "volatilityPct": 12.980918933700375,
         "maxDrawdownPct": -9.20266768110406,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 327.29998779296875
-          },
           {
             "date": "2025-10-20",
             "close": 330.95001220703125
@@ -4266,6 +4262,10 @@
           {
             "date": "2026-10-16",
             "close": 374.07000732421875
+          },
+          {
+            "date": "2026-10-19",
+            "close": 375.5400085449219
           }
         ]
       },
@@ -4277,7 +4277,7 @@
           "quality": 82,
           "moat": 88,
           "risk": 81.3,
-          "momentum": 54.0,
+          "momentum": 54.7,
           "aiExposure": 42,
           "diversification": 96,
           "expense": 96,
@@ -4285,12 +4285,12 @@
           "managerReference": 50
         },
         "perspectives": {
-          "composite": 70.5,
+          "composite": 70.6,
           "buffett_munger": 82.2,
           "bogle": 92.5,
-          "peter_lynch": 67.6,
+          "peter_lynch": 67.7,
           "howard_marks": 83.1,
-          "tech_growth_risk": 64.7
+          "tech_growth_risk": 64.8
         },
         "action": {
           "label": "Continue observing",
@@ -4311,32 +4311,28 @@
         "shortName": "iShares 0-3 Month Treasury Bond",
         "longName": "iShares 0-3 Month Treasury Bond ETF",
         "regularMarketPrice": 100.59,
-        "regularMarketChange": 0.0399932861328125,
-        "regularMarketChangePercent": 0.03977452503132195,
-        "regularMarketPreviousClose": 100.55000305175781,
+        "regularMarketChange": 0.0,
+        "regularMarketChangePercent": 0.0,
+        "regularMarketPreviousClose": 100.58999633789062,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 100.73,
         "fiftyTwoWeekLow": 100.27,
-        "regularMarketVolume": 22542290,
+        "regularMarketVolume": 19383414,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 0.02983172237986942,
+        "return1mPct": 0.0,
         "return3mPct": -0.00994248149321919,
-        "return1yPct": 0.019883308269941224,
-        "volatilityPct": 1.00956875593319,
+        "return1yPct": 0.009936872791804774,
+        "volatilityPct": 1.0095199730391642,
         "maxDrawdownPct": -0.4368570652040549,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 100.56999969482422
-          },
           {
             "date": "2025-10-20",
             "close": 100.58000183105469
@@ -5336,6 +5332,10 @@
           {
             "date": "2026-10-16",
             "close": 100.58999633789062
+          },
+          {
+            "date": "2026-10-19",
+            "close": 100.58999633789062
           }
         ]
       },
@@ -5380,33 +5380,29 @@
       "quote": {
         "shortName": "PDD Holdings Inc.",
         "longName": "PDD Holdings Inc.",
-        "regularMarketPrice": 80.97,
-        "regularMarketChange": -1.4499969482421875,
-        "regularMarketChangePercent": -1.7592780641294992,
-        "regularMarketPreviousClose": 82.41999816894531,
+        "regularMarketPrice": 81.39,
+        "regularMarketChange": 0.4199981689453125,
+        "regularMarketChangePercent": 0.5187083643490409,
+        "regularMarketPreviousClose": 80.97000122070312,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 139.41,
         "fiftyTwoWeekLow": 71.94,
-        "regularMarketVolume": 4663037,
+        "regularMarketVolume": 3732271,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 4.168271869089679,
-        "return3mPct": -4.550277645919476,
-        "return1yPct": -36.978515011463685,
-        "volatilityPct": 33.39430299784741,
+        "return1mPct": 3.1558907675721892,
+        "return3mPct": -2.6318902316364245,
+        "return1yPct": -38.134690711438154,
+        "volatilityPct": 33.30171468788926,
         "maxDrawdownPct": -46.934047302796756,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 128.47999572753906
-          },
           {
             "date": "2025-10-20",
             "close": 131.55999755859375
@@ -6406,6 +6402,10 @@
           {
             "date": "2026-10-16",
             "close": 80.97000122070312
+          },
+          {
+            "date": "2026-10-19",
+            "close": 81.38999938964844
           }
         ]
       },
@@ -6423,8 +6423,8 @@
           "value": 45,
           "quality": 62,
           "moat": 55,
-          "risk": 39.1,
-          "momentum": 42.6,
+          "risk": 39.2,
+          "momentum": 42.4,
           "aiExposure": 20,
           "diversification": 15,
           "expense": 0,
@@ -6434,7 +6434,7 @@
         "perspectives": {
           "composite": 42.7,
           "buffett_munger": 50.3,
-          "bogle": 25.6,
+          "bogle": 25.7,
           "peter_lynch": 40.3,
           "howard_marks": 49.0,
           "tech_growth_risk": 38.7
@@ -6446,14 +6446,9 @@
         },
         "explanation": [
           "Stock lens: moat 55/100, quality 62/100, value 45/100.",
-          "Risk score is 39.1/100 based on recent volatility and drawdown.",
+          "Risk score is 39.2/100 based on recent volatility and drawdown.",
           "Existing learning position; new capital should usually compare against core ETFs first."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "AAPL": {
@@ -6463,33 +6458,29 @@
       "quote": {
         "shortName": "Apple Inc.",
         "longName": "Apple Inc.",
-        "regularMarketPrice": 343.46,
-        "regularMarketChange": 1.459991455078125,
-        "regularMarketChangePercent": 0.4268980862801586,
-        "regularMarketPreviousClose": 342.0,
+        "regularMarketPrice": 342.94,
+        "regularMarketChange": -0.519989013671875,
+        "regularMarketChangePercent": -0.15139725924667724,
+        "regularMarketPreviousClose": 343.4599914550781,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 348.15,
         "fiftyTwoWeekLow": 243.42,
-        "regularMarketVolume": 59946368,
+        "regularMarketVolume": 34524344,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 1.9169114110024088,
-        "return3mPct": 4.796485533993389,
-        "return1yPct": 36.13698545131972,
-        "volatilityPct": 24.408795253934688,
+        "return1mPct": 2.0260010887656277,
+        "return3mPct": 5.2318227090700775,
+        "return1yPct": 30.773343201739078,
+        "volatilityPct": 24.106525539735006,
         "maxDrawdownPct": -13.82298375943204,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 252.2899932861328
-          },
           {
             "date": "2025-10-20",
             "close": 262.239990234375
@@ -7489,6 +7480,10 @@
           {
             "date": "2026-10-16",
             "close": 343.4599914550781
+          },
+          {
+            "date": "2026-10-19",
+            "close": 342.94000244140625
           }
         ]
       },
@@ -7506,8 +7501,8 @@
           "value": 45,
           "quality": 90,
           "moat": 92,
-          "risk": 66.8,
-          "momentum": 64.7,
+          "risk": 67.1,
+          "momentum": 63.8,
           "aiExposure": 55,
           "diversification": 15,
           "expense": 0,
@@ -7515,12 +7510,12 @@
           "managerReference": 58
         },
         "perspectives": {
-          "composite": 63.4,
-          "buffett_munger": 75.3,
-          "bogle": 38.7,
-          "peter_lynch": 62.1,
-          "howard_marks": 64.9,
-          "tech_growth_risk": 64.7
+          "composite": 63.3,
+          "buffett_munger": 75.4,
+          "bogle": 38.8,
+          "peter_lynch": 62.0,
+          "howard_marks": 65.1,
+          "tech_growth_risk": 64.6
         },
         "action": {
           "label": "Continue observing",
@@ -7529,13 +7524,8 @@
         },
         "explanation": [
           "Stock lens: moat 92/100, quality 90/100, value 45/100.",
-          "Risk score is 66.8/100 based on recent volatility and drawdown."
+          "Risk score is 67.1/100 based on recent volatility and drawdown."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "MSFT": {
@@ -7545,33 +7535,29 @@
       "quote": {
         "shortName": "Microsoft Corporation",
         "longName": "Microsoft Corporation",
-        "regularMarketPrice": 529.05,
-        "regularMarketChange": -10.3900146484375,
-        "regularMarketChangePercent": -1.9260741883090238,
-        "regularMarketPreviousClose": 539.4400024414062,
+        "regularMarketPrice": 533.52,
+        "regularMarketChange": 4.47003173828125,
+        "regularMarketChangePercent": 0.8449167075740505,
+        "regularMarketPreviousClose": 529.0499877929688,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 553.72,
         "fiftyTwoWeekLow": 349.2,
-        "regularMarketVolume": 24845667,
+        "regularMarketVolume": 17469801,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 6.288294885578849,
-        "return3mPct": 33.01068203468731,
-        "return1yPct": 3.0121831434922752,
-        "volatilityPct": 32.97458670558541,
+        "return1mPct": 8.048122817893955,
+        "return3mPct": 36.68084862854235,
+        "return1yPct": 3.2372999120004353,
+        "volatilityPct": 32.979320821394374,
         "maxDrawdownPct": -34.910623756161144,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 513.5800170898438
-          },
           {
             "date": "2025-10-20",
             "close": 516.7899780273438
@@ -8571,6 +8557,10 @@
           {
             "date": "2026-10-16",
             "close": 529.0499877929688
+          },
+          {
+            "date": "2026-10-19",
+            "close": 533.52001953125
           }
         ]
       },
@@ -8595,7 +8585,7 @@
           "quality": 92,
           "moat": 94,
           "risk": 46.2,
-          "momentum": 81.4,
+          "momentum": 86.1,
           "aiExposure": 88,
           "diversification": 15,
           "expense": 0,
@@ -8603,12 +8593,12 @@
           "managerReference": 66
         },
         "perspectives": {
-          "composite": 67.9,
+          "composite": 68.5,
           "buffett_munger": 74.0,
           "bogle": 34.2,
-          "peter_lynch": 74.1,
-          "howard_marks": 55.9,
-          "tech_growth_risk": 74.5
+          "peter_lynch": 75.0,
+          "howard_marks": 55.1,
+          "tech_growth_risk": 75.2
         },
         "action": {
           "label": "Continue observing",
@@ -8620,11 +8610,6 @@
           "Risk score is 46.2/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "NVDA": {
@@ -8634,33 +8619,29 @@
       "quote": {
         "shortName": "NVIDIA Corporation",
         "longName": "NVIDIA Corporation",
-        "regularMarketPrice": 214.13,
-        "regularMarketChange": -3.0999908447265625,
-        "regularMarketChangePercent": -1.427054691201457,
-        "regularMarketPreviousClose": 217.22999572753906,
+        "regularMarketPrice": 217.09,
+        "regularMarketChange": 2.959991455078125,
+        "regularMarketChangePercent": 1.3823338101066396,
+        "regularMarketPreviousClose": 214.1300048828125,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 243.37,
         "fiftyTwoWeekLow": 164.27,
-        "regularMarketVolume": 121252522,
+        "regularMarketVolume": 98236684,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -2.375303885321578,
-        "return3mPct": 3.29973072421208,
-        "return1yPct": 16.87043087881863,
-        "volatilityPct": 37.39713714763973,
+        "return1mPct": -2.330502467719664,
+        "return3mPct": 2.3719696487816133,
+        "return1yPct": 18.862241055282624,
+        "volatilityPct": 37.4173421134919,
         "maxDrawdownPct": -20.223143583337766,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 183.22000122070312
-          },
           {
             "date": "2025-10-20",
             "close": 182.63999938964844
@@ -9660,6 +9641,10 @@
           {
             "date": "2026-10-16",
             "close": 214.1300048828125
+          },
+          {
+            "date": "2026-10-19",
+            "close": 217.08999633789062
           }
         ]
       },
@@ -9690,7 +9675,7 @@
           "quality": 84,
           "moat": 82,
           "risk": 49.6,
-          "momentum": 53.7,
+          "momentum": 53.6,
           "aiExposure": 98,
           "diversification": 15,
           "expense": 0,
@@ -9702,8 +9687,8 @@
           "buffett_munger": 68.9,
           "bogle": 35.2,
           "peter_lynch": 68.9,
-          "howard_marks": 59.2,
-          "tech_growth_risk": 72.1
+          "howard_marks": 59.1,
+          "tech_growth_risk": 72.0
         },
         "action": {
           "label": "Continue observing",
@@ -9715,11 +9700,6 @@
           "Risk score is 49.6/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "TSLA": {
@@ -9729,33 +9709,29 @@
       "quote": {
         "shortName": "Tesla, Inc.",
         "longName": "Tesla, Inc.",
-        "regularMarketPrice": 354.72,
-        "regularMarketChange": -7.720001220703125,
-        "regularMarketChangePercent": -2.1300080478702577,
-        "regularMarketPreviousClose": 362.44000244140625,
+        "regularMarketPrice": 368.06,
+        "regularMarketChange": 13.339996337890625,
+        "regularMarketChangePercent": 3.7607116294495757,
+        "regularMarketPreviousClose": 354.7200012207031,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 498.83,
         "fiftyTwoWeekLow": 297.38,
-        "regularMarketVolume": 61706132,
+        "regularMarketVolume": 38651173,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -3.1349018579054255,
-        "return3mPct": -6.389040699608229,
-        "return1yPct": -19.255194921123618,
-        "volatilityPct": 44.874423924238386,
+        "return1mPct": 1.040439415605987,
+        "return3mPct": -1.5908697766564672,
+        "return1yPct": -17.739086877598066,
+        "volatilityPct": 44.997004107512836,
         "maxDrawdownPct": -39.10345301895269,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 439.30999755859375
-          },
           {
             "date": "2025-10-20",
             "close": 447.42999267578125
@@ -10755,6 +10731,10 @@
           {
             "date": "2026-10-16",
             "close": 354.7200012207031
+          },
+          {
+            "date": "2026-10-19",
+            "close": 368.05999755859375
           }
         ]
       },
@@ -10772,8 +10752,8 @@
           "value": 45,
           "quality": 60,
           "moat": 58,
-          "risk": 31.4,
-          "momentum": 37.0,
+          "risk": 31.2,
+          "momentum": 45.7,
           "aiExposure": 65,
           "diversification": 15,
           "expense": 0,
@@ -10781,12 +10761,12 @@
           "managerReference": 58
         },
         "perspectives": {
-          "composite": 47.6,
-          "buffett_munger": 50.6,
+          "composite": 48.6,
+          "buffett_munger": 50.5,
           "bogle": 25.7,
-          "peter_lynch": 50.2,
-          "howard_marks": 47.9,
-          "tech_growth_risk": 50.2
+          "peter_lynch": 51.9,
+          "howard_marks": 47.8,
+          "tech_growth_risk": 51.6
         },
         "action": {
           "label": "Not attractive for now",
@@ -10795,13 +10775,8 @@
         },
         "explanation": [
           "Stock lens: moat 58/100, quality 60/100, value 45/100.",
-          "Risk score is 31.4/100 based on recent volatility and drawdown."
+          "Risk score is 31.2/100 based on recent volatility and drawdown."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "GOOGL": {
@@ -10811,33 +10786,29 @@
       "quote": {
         "shortName": "Alphabet Inc.",
         "longName": "Alphabet Inc.",
-        "regularMarketPrice": 340.59,
-        "regularMarketChange": -8.6300048828125,
-        "regularMarketChangePercent": -2.4712229690871723,
-        "regularMarketPreviousClose": 349.2200012207031,
+        "regularMarketPrice": 344.18,
+        "regularMarketChange": 3.589996337890625,
+        "regularMarketChangePercent": 1.0540521966267757,
+        "regularMarketPreviousClose": 340.5899963378906,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 408.61,
         "fiftyTwoWeekLow": 244.15,
-        "regularMarketVolume": 28641884,
+        "regularMarketVolume": 19012489,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -1.9405149267101018,
-        "return3mPct": -1.8896723819473382,
-        "return1yPct": 34.46111023863529,
-        "volatilityPct": 31.580027914617165,
+        "return1mPct": -1.5334484574322405,
+        "return3mPct": 0.6109492707370157,
+        "return1yPct": 34.157087917512726,
+        "volatilityPct": 31.57246095560975,
         "maxDrawdownPct": -21.09433056126816,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 253.3000030517578
-          },
           {
             "date": "2025-10-20",
             "close": 256.54998779296875
@@ -11837,6 +11808,10 @@
           {
             "date": "2026-10-16",
             "close": 340.5899963378906
+          },
+          {
+            "date": "2026-10-19",
+            "close": 344.17999267578125
           }
         ]
       },
@@ -11867,7 +11842,7 @@
           "quality": 86,
           "moat": 88,
           "risk": 55.2,
-          "momentum": 55.0,
+          "momentum": 57.1,
           "aiExposure": 82,
           "diversification": 15,
           "expense": 0,
@@ -11875,12 +11850,12 @@
           "managerReference": 74
         },
         "perspectives": {
-          "composite": 65.2,
+          "composite": 65.5,
           "buffett_munger": 72.1,
           "bogle": 36.9,
-          "peter_lynch": 66.4,
+          "peter_lynch": 66.8,
           "howard_marks": 61.5,
-          "tech_growth_risk": 68.9
+          "tech_growth_risk": 69.2
         },
         "action": {
           "label": "Continue observing",
@@ -11892,11 +11867,6 @@
           "Risk score is 55.2/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "AMD": {
@@ -11906,33 +11876,29 @@
       "quote": {
         "shortName": "Advanced Micro Devices, Inc.",
         "longName": "Advanced Micro Devices, Inc.",
-        "regularMarketPrice": 528.75,
-        "regularMarketChange": -33.47998046875,
-        "regularMarketChangePercent": -5.954855064974762,
-        "regularMarketPreviousClose": 562.22998046875,
+        "regularMarketPrice": 538.05,
+        "regularMarketChange": 9.29998779296875,
+        "regularMarketChangePercent": 1.7588629395685507,
+        "regularMarketPreviousClose": 528.75,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 658.52,
         "fiftyTwoWeekLow": 188.22,
-        "regularMarketVolume": 22575514,
+        "regularMarketVolume": 20120889,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -2.9976748886292315,
-        "return3mPct": -2.880075103635771,
-        "return1yPct": 126.85343909652885,
-        "volatilityPct": 68.04011598950183,
+        "return1mPct": -3.888753393310207,
+        "return3mPct": -2.5854161198977876,
+        "return1yPct": 123.66561076386553,
+        "volatilityPct": 67.99548706691112,
         "maxDrawdownPct": -27.760751088284852,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 233.0800018310547
-          },
           {
             "date": "2025-10-20",
             "close": 240.55999755859375
@@ -12932,6 +12898,10 @@
           {
             "date": "2026-10-16",
             "close": 528.75
+          },
+          {
+            "date": "2026-10-19",
+            "close": 538.0499877929688
           }
         ]
       },
@@ -12950,7 +12920,7 @@
           "quality": 62,
           "moat": 58,
           "risk": 13.3,
-          "momentum": 76.1,
+          "momentum": 74.4,
           "aiExposure": 88,
           "diversification": 15,
           "expense": 0,
@@ -12958,12 +12928,12 @@
           "managerReference": 58
         },
         "perspectives": {
-          "composite": 53.4,
+          "composite": 53.2,
           "buffett_munger": 49.0,
           "bogle": 21.9,
-          "peter_lynch": 64.6,
-          "howard_marks": 40.8,
-          "tech_growth_risk": 61.0
+          "peter_lynch": 64.3,
+          "howard_marks": 41.1,
+          "tech_growth_risk": 60.7
         },
         "action": {
           "label": "Not attractive for now",
@@ -12975,11 +12945,6 @@
           "Risk score is 13.3/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "AVGO": {
@@ -12989,33 +12954,29 @@
       "quote": {
         "shortName": "Broadcom Inc.",
         "longName": "Broadcom Inc.",
-        "regularMarketPrice": 328.75,
-        "regularMarketChange": -15.579986572265625,
-        "regularMarketChangePercent": -4.524725460991997,
-        "regularMarketPreviousClose": 344.3299865722656,
+        "regularMarketPrice": 334.59,
+        "regularMarketChange": 5.839996337890625,
+        "regularMarketChangePercent": 1.776424741563698,
+        "regularMarketPreviousClose": 328.75,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 495.0,
         "fiftyTwoWeekLow": 289.96,
-        "regularMarketVolume": 29839593,
+        "regularMarketVolume": 17120557,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -5.341200243297073,
-        "return3mPct": -14.941785252263905,
-        "return1yPct": -5.8912739711248,
-        "volatilityPct": 45.79749974814564,
+        "return1mPct": -6.437177359866276,
+        "return3mPct": -15.680048789979285,
+        "return1yPct": -4.19482141396601,
+        "volatilityPct": 45.83150815473425,
         "maxDrawdownPct": -31.733705380312884,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 349.3299865722656
-          },
           {
             "date": "2025-10-20",
             "close": 349.239990234375
@@ -14015,6 +13976,10 @@
           {
             "date": "2026-10-16",
             "close": 328.75
+          },
+          {
+            "date": "2026-10-19",
+            "close": 334.5899963378906
           }
         ]
       },
@@ -14032,8 +13997,8 @@
           "value": 45,
           "quality": 62,
           "moat": 58,
-          "risk": 34.5,
-          "momentum": 31.7,
+          "risk": 34.4,
+          "momentum": 30.3,
           "aiExposure": 86,
           "diversification": 15,
           "expense": 0,
@@ -14041,12 +14006,12 @@
           "managerReference": 58
         },
         "perspectives": {
-          "composite": 51.6,
+          "composite": 51.5,
           "buffett_munger": 52.4,
           "bogle": 28.2,
-          "peter_lynch": 55.3,
+          "peter_lynch": 55.1,
           "howard_marks": 50.6,
-          "tech_growth_risk": 57.1
+          "tech_growth_risk": 56.9
         },
         "action": {
           "label": "Not attractive for now",
@@ -14055,14 +14020,9 @@
         },
         "explanation": [
           "Stock lens: moat 58/100, quality 62/100, value 45/100.",
-          "Risk score is 34.5/100 based on recent volatility and drawdown.",
+          "Risk score is 34.4/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "TSM": {
@@ -14072,33 +14032,29 @@
       "quote": {
         "shortName": "Taiwan Semiconductor Manufactur",
         "longName": "Taiwan Semiconductor Manufacturing Company Limited",
-        "regularMarketPrice": 412.61,
-        "regularMarketChange": -9.6400146484375,
-        "regularMarketChangePercent": -2.2830111660005925,
-        "regularMarketPreviousClose": 422.25,
+        "regularMarketPrice": 420.22,
+        "regularMarketChange": 7.610015869140625,
+        "regularMarketChangePercent": 1.8443605679238528,
+        "regularMarketPreviousClose": 412.6099853515625,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 487.47,
         "fiftyTwoWeekLow": 266.82,
-        "regularMarketVolume": 16585037,
+        "regularMarketVolume": 12307572,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -4.102176361609111,
-        "return3mPct": -2.8261228925326454,
-        "return1yPct": 39.82987804241125,
-        "volatilityPct": 38.89360611187846,
+        "return1mPct": -3.324363715150469,
+        "return3mPct": -0.23503484116201845,
+        "return1yPct": 41.15552031904759,
+        "volatilityPct": 38.92346493968999,
         "maxDrawdownPct": -21.54657795053414,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 295.0799865722656
-          },
           {
             "date": "2025-10-20",
             "close": 297.70001220703125
@@ -15098,6 +15054,10 @@
           {
             "date": "2026-10-16",
             "close": 412.6099853515625
+          },
+          {
+            "date": "2026-10-19",
+            "close": 420.2200012207031
           }
         ]
       },
@@ -15128,7 +15088,7 @@
           "quality": 62,
           "moat": 58,
           "risk": 47.3,
-          "momentum": 53.1,
+          "momentum": 56.1,
           "aiExposure": 84,
           "diversification": 15,
           "expense": 0,
@@ -15136,12 +15096,12 @@
           "managerReference": 74
         },
         "perspectives": {
-          "composite": 59.5,
+          "composite": 59.8,
           "buffett_munger": 55.7,
           "bogle": 34.5,
-          "peter_lynch": 61.6,
+          "peter_lynch": 62.2,
           "howard_marks": 58.2,
-          "tech_growth_risk": 62.9
+          "tech_growth_risk": 63.4
         },
         "action": {
           "label": "Not attractive for now",
@@ -15153,11 +15113,6 @@
           "Risk score is 47.3/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "ASML": {
@@ -15167,33 +15122,29 @@
       "quote": {
         "shortName": "ASML Holding N.V. - New York Re",
         "longName": "ASML Holding N.V.",
-        "regularMarketPrice": 1641.52,
-        "regularMarketChange": -15.919921875,
-        "regularMarketChangePercent": -0.9605127448233719,
-        "regularMarketPreviousClose": 1657.43994140625,
+        "regularMarketPrice": 1647.12,
+        "regularMarketChange": 5.5999755859375,
+        "regularMarketChangePercent": 0.341145738054216,
+        "regularMarketPreviousClose": 1641.52001953125,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 1999.96,
         "fiftyTwoWeekLow": 946.11,
-        "regularMarketVolume": 1891022,
+        "regularMarketVolume": 1255329,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 0.7271395599350639,
-        "return3mPct": -8.880882668822343,
-        "return1yPct": 59.48390494059379,
-        "volatilityPct": 46.18786389574983,
+        "return1mPct": -1.9524767828291267,
+        "return3mPct": -8.58779214213936,
+        "return1yPct": 58.05018054317686,
+        "volatilityPct": 46.176510234205224,
         "maxDrawdownPct": -22.05394547823677,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 1029.27001953125
-          },
           {
             "date": "2025-10-20",
             "close": 1042.1500244140625
@@ -16193,6 +16144,10 @@
           {
             "date": "2026-10-16",
             "close": 1641.52001953125
+          },
+          {
+            "date": "2026-10-19",
+            "close": 1647.1199951171875
           }
         ]
       },
@@ -16204,7 +16159,7 @@
           "quality": 62,
           "moat": 58,
           "risk": 39.4,
-          "momentum": 59.5,
+          "momentum": 56.2,
           "aiExposure": 78,
           "diversification": 15,
           "expense": 0,
@@ -16212,12 +16167,12 @@
           "managerReference": 50
         },
         "perspectives": {
-          "composite": 53.0,
+          "composite": 52.6,
           "buffett_munger": 52.4,
           "bogle": 28.1,
-          "peter_lynch": 57.7,
+          "peter_lynch": 57.0,
           "howard_marks": 51.3,
-          "tech_growth_risk": 59.6
+          "tech_growth_risk": 59.0
         },
         "action": {
           "label": "Not attractive for now",
@@ -16229,11 +16184,6 @@
           "Risk score is 39.4/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "AMZN": {
@@ -16243,33 +16193,29 @@
       "quote": {
         "shortName": "Amazon.com, Inc.",
         "longName": "Amazon.com, Inc.",
-        "regularMarketPrice": 250.0,
-        "regularMarketChange": -4.7599945068359375,
-        "regularMarketChangePercent": -1.868423068563152,
-        "regularMarketPreviousClose": 254.75999450683594,
+        "regularMarketPrice": 262.45,
+        "regularMarketChange": 12.45001220703125,
+        "regularMarketChangePercent": 4.980004882812494,
+        "regularMarketPreviousClose": 250.0,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 287.2,
         "fiftyTwoWeekLow": 196.0,
-        "regularMarketVolume": 40427342,
+        "regularMarketVolume": 54744203,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -0.4737459412556988,
-        "return3mPct": 0.9896978057115868,
-        "return1yPct": 17.34885837337894,
-        "volatilityPct": 34.363133889559634,
+        "return1mPct": 3.4448800843007277,
+        "return3mPct": 7.188076644798946,
+        "return1yPct": 21.235226065575997,
+        "volatilityPct": 34.67921797122314,
         "maxDrawdownPct": -21.73622311569574,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 213.0399932861328
-          },
           {
             "date": "2025-10-20",
             "close": 216.47999572753906
@@ -17269,6 +17215,10 @@
           {
             "date": "2026-10-16",
             "close": 250.0
+          },
+          {
+            "date": "2026-10-19",
+            "close": 262.45001220703125
           }
         ]
       },
@@ -17310,8 +17260,8 @@
           "value": 45,
           "quality": 62,
           "moat": 58,
-          "risk": 52.0,
-          "momentum": 54.5,
+          "risk": 51.6,
+          "momentum": 64.5,
           "aiExposure": 75,
           "diversification": 15,
           "expense": 0,
@@ -17319,12 +17269,12 @@
           "managerReference": 74
         },
         "perspectives": {
-          "composite": 58.1,
+          "composite": 59.3,
           "buffett_munger": 55.6,
-          "bogle": 34.3,
-          "peter_lynch": 58.5,
-          "howard_marks": 58.7,
-          "tech_growth_risk": 60.8
+          "bogle": 34.2,
+          "peter_lynch": 60.5,
+          "howard_marks": 58.6,
+          "tech_growth_risk": 62.4
         },
         "action": {
           "label": "Not attractive for now",
@@ -17333,14 +17283,9 @@
         },
         "explanation": [
           "Stock lens: moat 58/100, quality 62/100, value 45/100.",
-          "Risk score is 52.0/100 based on recent volatility and drawdown.",
+          "Risk score is 51.6/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "ORCL": {
@@ -17350,33 +17295,29 @@
       "quote": {
         "shortName": "Oracle Corporation",
         "longName": "Oracle Corporation",
-        "regularMarketPrice": 128.23,
-        "regularMarketChange": -6.2400054931640625,
-        "regularMarketChangePercent": -4.640444289817813,
-        "regularMarketPreviousClose": 134.47000122070312,
+        "regularMarketPrice": 129.59,
+        "regularMarketChange": 1.3600006103515625,
+        "regularMarketChangePercent": 1.0605947560360818,
+        "regularMarketPreviousClose": 128.22999572753906,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
-        "fiftyTwoWeekHigh": 289.24,
+        "fiftyTwoWeekHigh": 287.19,
         "fiftyTwoWeekLow": 114.5,
-        "regularMarketVolume": 34809217,
+        "regularMarketVolume": 23540613,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -14.848264263305156,
-        "return3mPct": 0.9287624143547113,
-        "return1yPct": -55.98160145473654,
-        "volatilityPct": 57.25112143611744,
-        "maxDrawdownPct": -60.52658720007007,
+        "return1mPct": -12.207847840898411,
+        "return3mPct": 2.9799746576048447,
+        "return1yPct": -53.24698760293545,
+        "volatilityPct": 57.07911953398769,
+        "maxDrawdownPct": -59.41481547543843,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 291.30999755859375
-          },
           {
             "date": "2025-10-20",
             "close": 277.17999267578125
@@ -18376,6 +18317,10 @@
           {
             "date": "2026-10-16",
             "close": 128.22999572753906
+          },
+          {
+            "date": "2026-10-19",
+            "close": 129.58999633789062
           }
         ]
       },
@@ -18399,8 +18344,8 @@
           "value": 45,
           "quality": 62,
           "moat": 58,
-          "risk": 6.6,
-          "momentum": 18.8,
+          "risk": 7.4,
+          "momentum": 24.1,
           "aiExposure": 64,
           "diversification": 15,
           "expense": 0,
@@ -18408,12 +18353,12 @@
           "managerReference": 66
         },
         "perspectives": {
-          "composite": 41.8,
-          "buffett_munger": 47.2,
-          "bogle": 18.3,
-          "peter_lynch": 46.8,
-          "howard_marks": 37.5,
-          "tech_growth_risk": 42.9
+          "composite": 42.6,
+          "buffett_munger": 47.3,
+          "bogle": 18.5,
+          "peter_lynch": 47.8,
+          "howard_marks": 37.8,
+          "tech_growth_risk": 43.9
         },
         "action": {
           "label": "Not attractive for now",
@@ -18422,13 +18367,8 @@
         },
         "explanation": [
           "Stock lens: moat 58/100, quality 62/100, value 45/100.",
-          "Risk score is 6.6/100 based on recent volatility and drawdown."
+          "Risk score is 7.4/100 based on recent volatility and drawdown."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "PLTR": {
@@ -18438,33 +18378,29 @@
       "quote": {
         "shortName": "Palantir Technologies Inc.",
         "longName": "Palantir Technologies Inc.",
-        "regularMarketPrice": 186.03,
-        "regularMarketChange": -14.470001220703125,
-        "regularMarketChangePercent": -7.216958214814529,
-        "regularMarketPreviousClose": 200.5,
+        "regularMarketPrice": 194.15,
+        "regularMarketChange": 8.1199951171875,
+        "regularMarketChangePercent": 4.364884787652423,
+        "regularMarketPreviousClose": 186.02999877929688,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 212.94,
         "fiftyTwoWeekLow": 106.37,
-        "regularMarketVolume": 33354882,
+        "regularMarketVolume": 23719536,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 5.55492111949154,
-        "return3mPct": 40.23066006625715,
-        "return1yPct": 4.423241736057104,
-        "volatilityPct": 60.743000750165685,
+        "return1mPct": 9.294074850012656,
+        "return3mPct": 55.85614062143338,
+        "return1yPct": 6.9166792289719226,
+        "volatilityPct": 60.86677763725964,
         "maxDrawdownPct": -48.22376656276136,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 178.14999389648438
-          },
           {
             "date": "2025-10-20",
             "close": 181.58999633789062
@@ -19464,6 +19400,10 @@
           {
             "date": "2026-10-16",
             "close": 186.02999877929688
+          },
+          {
+            "date": "2026-10-19",
+            "close": 194.14999389648438
           }
         ]
       },
@@ -19481,8 +19421,8 @@
           "value": 45,
           "quality": 62,
           "moat": 58,
-          "risk": 9.7,
-          "momentum": 85.9,
+          "risk": 9.6,
+          "momentum": 100,
           "aiExposure": 82,
           "diversification": 15,
           "expense": 0,
@@ -19490,12 +19430,12 @@
           "managerReference": 58
         },
         "perspectives": {
-          "composite": 53.2,
-          "buffett_munger": 48.5,
+          "composite": 54.9,
+          "buffett_munger": 48.4,
           "bogle": 20.8,
-          "peter_lynch": 65.4,
-          "howard_marks": 37.7,
-          "tech_growth_risk": 60.1
+          "peter_lynch": 68.2,
+          "howard_marks": 35.4,
+          "tech_growth_risk": 62.3
         },
         "action": {
           "label": "Not attractive for now",
@@ -19504,14 +19444,9 @@
         },
         "explanation": [
           "Stock lens: moat 58/100, quality 62/100, value 45/100.",
-          "Risk score is 9.7/100 based on recent volatility and drawdown.",
+          "Risk score is 9.6/100 based on recent volatility and drawdown.",
           "High AI/technology exposure; useful for learning but valuation discipline matters."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "NOW": {
@@ -19521,33 +19456,29 @@
       "quote": {
         "shortName": "ServiceNow, Inc.",
         "longName": "ServiceNow, Inc.",
-        "regularMarketPrice": 141.97,
-        "regularMarketChange": -6.600006103515625,
-        "regularMarketChangePercent": -4.4423542963908496,
-        "regularMarketPreviousClose": 148.57000732421875,
+        "regularMarketPrice": 145.36,
+        "regularMarketChange": 3.3899993896484375,
+        "regularMarketChangePercent": 2.3878279640065836,
+        "regularMarketPreviousClose": 141.97000122070312,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 192.966,
         "fiftyTwoWeekLow": 81.24,
-        "regularMarketVolume": 15460597,
+        "regularMarketVolume": 9549048,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": 2.5276232896260797,
-        "return3mPct": 39.104452887328954,
-        "return1yPct": -21.442009593988885,
-        "volatilityPct": 58.01566413377925,
+        "return1mPct": 7.300508821533103,
+        "return3mPct": 52.27320553577874,
+        "return1yPct": -20.789055113324217,
+        "volatilityPct": 58.0450095823159,
         "maxDrawdownPct": -56.14452127400548,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 180.72000122070312
-          },
           {
             "date": "2025-10-20",
             "close": 183.50999450683594
@@ -20547,6 +20478,10 @@
           {
             "date": "2026-10-16",
             "close": 141.97000122070312
+          },
+          {
+            "date": "2026-10-19",
+            "close": 145.36000061035156
           }
         ]
       },
@@ -20558,7 +20493,7 @@
           "quality": 62,
           "moat": 58,
           "risk": 8.2,
-          "momentum": 75.0,
+          "momentum": 90.2,
           "aiExposure": 62,
           "diversification": 15,
           "expense": 0,
@@ -20566,12 +20501,12 @@
           "managerReference": 50
         },
         "perspectives": {
-          "composite": 47.3,
+          "composite": 49.1,
           "buffett_munger": 47.4,
           "bogle": 18.8,
-          "peter_lynch": 57.6,
-          "howard_marks": 37.4,
-          "tech_growth_risk": 51.6
+          "peter_lynch": 60.6,
+          "howard_marks": 34.9,
+          "tech_growth_risk": 54.0
         },
         "action": {
           "label": "Not attractive for now",
@@ -20582,11 +20517,6 @@
           "Stock lens: moat 58/100, quality 62/100, value 45/100.",
           "Risk score is 8.2/100 based on recent volatility and drawdown."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     },
     "CRM": {
@@ -20596,33 +20526,29 @@
       "quote": {
         "shortName": "Salesforce, Inc.",
         "longName": "Salesforce, Inc.",
-        "regularMarketPrice": 240.7,
-        "regularMarketChange": -6.040008544921875,
-        "regularMarketChangePercent": -2.4479242970144144,
-        "regularMarketPreviousClose": 246.74000549316406,
+        "regularMarketPrice": 242.45,
+        "regularMarketChange": 1.75,
+        "regularMarketChangePercent": 0.7270461247144588,
+        "regularMarketPreviousClose": 240.6999969482422,
         "marketCap": null,
         "trailingPE": null,
         "forwardPE": null,
         "epsTrailingTwelveMonths": null,
         "fiftyTwoWeekHigh": 269.11,
         "fiftyTwoWeekLow": 146.32,
-        "regularMarketVolume": 8335726,
+        "regularMarketVolume": 7026111,
         "priceToBook": null,
         "returnOnEquity": null,
         "dividendYield": null,
         "trailingAnnualDividendYield": null
       },
       "metrics": {
-        "return1mPct": -0.885323904153823,
-        "return3mPct": 41.53828084427062,
-        "return1yPct": -0.9791035317116115,
-        "volatilityPct": 47.680031992186336,
+        "return1mPct": 1.9040008465703417,
+        "return3mPct": 48.74232941609951,
+        "return1yPct": -4.652352480669375,
+        "volatilityPct": 47.46246856513597,
         "maxDrawdownPct": -43.61266990110416,
         "history": [
-          {
-            "date": "2025-10-17",
-            "close": 243.0800018310547
-          },
           {
             "date": "2025-10-20",
             "close": 254.27999877929688
@@ -21622,6 +21548,10 @@
           {
             "date": "2026-10-16",
             "close": 240.6999969482422
+          },
+          {
+            "date": "2026-10-19",
+            "close": 242.4499969482422
           }
         ]
       },
@@ -21639,8 +21569,8 @@
           "value": 45,
           "quality": 62,
           "moat": 58,
-          "risk": 25.9,
-          "momentum": 77.8,
+          "risk": 26.2,
+          "momentum": 85.2,
           "aiExposure": 55,
           "diversification": 15,
           "expense": 0,
@@ -21648,12 +21578,12 @@
           "managerReference": 58
         },
         "perspectives": {
-          "composite": 50.6,
+          "composite": 51.6,
           "buffett_munger": 50.3,
-          "bogle": 24.1,
-          "peter_lynch": 56.8,
-          "howard_marks": 44.4,
-          "tech_growth_risk": 53.2
+          "bogle": 24.2,
+          "peter_lynch": 58.2,
+          "howard_marks": 43.3,
+          "tech_growth_risk": 54.4
         },
         "action": {
           "label": "Not attractive for now",
@@ -21662,21 +21592,16 @@
         },
         "explanation": [
           "Stock lens: moat 58/100, quality 62/100, value 45/100.",
-          "Risk score is 25.9/100 based on recent volatility and drawdown."
+          "Risk score is 26.2/100 based on recent volatility and drawdown."
         ]
-      },
-      "dataQuality": {
-        "valuationStatus": "quarantined",
-        "reason": "PE/forwardPE/marketCap与2026-05-17旧comps一致，不能配10/16价格。",
-        "checkedAt": "2026-10-19T12:34:12.455335+00:00"
       }
     }
   },
   "researchQuality": {
-    "checkedAt": "2026-10-19T12:34:12.455335+00:00",
-    "priceAsOf": "2026-10-16",
-    "valuationSourceAsOf": "2026-05-17T09:35:00+08:00",
-    "staleValuationFieldsQuarantined": [
+    "checkedAt": "2026-10-20T12:35:07.649326+00:00",
+    "priceAsOf": "2026-10-19",
+    "staleValuationSource": "2026-05-17T09:35:00+08:00",
+    "quarantinedValuationTickers": [
       "PDD",
       "AAPL",
       "MSFT",
@@ -21694,6 +21619,6 @@
       "CRM"
     ],
     "scoresRecomputed": false,
-    "scoreCaveat": "value45为缺失默认值；静态moat不代表实时基本面。"
+    "note": "15股PE/forwardPE/市值逐项匹配5/17旧comps，已隔离为null；value45为默认值，部分quality/moat静态；不是实时估值。"
   }
 }
