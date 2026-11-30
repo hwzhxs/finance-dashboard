@@ -10,6 +10,7 @@ same data files that Admin reads.
 - Tracks a small US market watchlist.
 - Scores stocks and ETFs through several investing lenses.
 - Builds rankings for the local dashboard.
+- Offers Chinese and English interface labels via the header language selector. The choice is saved in this browser; research notes and imported market content remain in their source language.
 - Creates short pre-market and post-close Discord-ready briefs.
 
 ## Local URLs
